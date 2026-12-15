@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jonasmauch.github.io/sitemap.xml
