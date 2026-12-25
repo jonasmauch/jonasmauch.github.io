@@ -38,9 +38,9 @@
   .hero .wrap { position: absolute; left: 0; right: 0; bottom: 4.6rem; z-index: 1; color: #fff; }
   .hero h1 { font-size: clamp(2.2rem, 6vw, 3.4rem); line-height: 1.05; margin: 0 0 .5rem; letter-spacing: -.01em; }
   .hero p { margin: 0; font-size: clamp(1.05rem, 2.4vw, 1.3rem); max-width: 34rem; opacity: .95; }
-  .hero .w { display: inline-block; opacity: 0; filter: blur(6px); transform: translateY(.3em);
+  .hero .w { display: inline-block; opacity: 0; transform: translateY(.3em);
              animation: wordin .7s ease-out forwards; }
-  @keyframes wordin { to { opacity: 1; filter: none; transform: none; } }
+  @keyframes wordin { from { opacity: 0; transform: translateY(.3em); } to { opacity: 1; transform: none; } }
   /* intro under hero */
   .intro { display: flex; gap: 1.6rem; align-items: center; margin-top: -3.2rem; position: relative; z-index: 2; flex-wrap: wrap; }
   .intro img { width: 150px; height: 150px; border-radius: 50%; object-fit: cover; border: 5px solid #fff;
@@ -77,7 +77,7 @@
   footer { margin: 4rem auto 2.5rem; font-size: .85rem; color: var(--muted); }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
-    .hero img, .hero .w { animation: none; transform: none; opacity: 1; filter: none; }
+    .hero img, .hero .w { animation: none; transform: none; opacity: 1; }
     .reveal { opacity: 1; transform: none; transition: none; }
     svg.map .route { stroke-dashoffset: 0; transition: none; }
     svg.map .pulse { animation: none; opacity: 0; }
